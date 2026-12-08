@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Arya Mulyanto, siswa XI RPL dan calon web developer.">
+  <title>Arya Mulyanto | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader"><div class="loader-logo">A<span>.</span></div><div class="loader-line"><span></span></div><p>Menyiapkan pengalaman...</p></div>
+  <canvas id="particles"></canvas>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#beranda">arya<span>.</span>dev</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#keahlian" class="nav-link">Keahlian</a>
+      <a href="#proyek" class="nav-link">Proyek</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">☼</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="hero-content">
+        <div class="eyebrow reveal"><span class="status-dot"></span> SISWA XI RPL · SMK NEGERI 2 CIPATUJAH</div>
+        <p class="hello reveal">Halo, dunia! Saya</p>
+        <h1 class="hero-title reveal">Arya <span>Mulyanto</span><i class="title-dot">.</i></h1>
+        <h2 class="role reveal">Saya seorang <span id="typing"></span><b class="typing-caret">|</b></h2>
+        <p class="hero-desc reveal">Saya sedang belajar membangun website dan aplikasi yang bermanfaat. Saya suka mengeksplorasi teknologi, mencoba hal baru, dan mengubah ide menjadi karya digital.</p>
+        <div class="hero-actions reveal">
+          <a href="#proyek" class="btn btn-primary">Lihat Proyek <span>↗</span></a>
+          <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+        <div class="hero-meta reveal"><span>📍 Tasikmalaya, Indonesia</span><span>✦ Terbuka untuk belajar & kolaborasi</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="card-top"><span></span><span></span><span></span><small>PROFILE.EXE</small></div>
+          <div class="avatar">A<span>.</span></div>
+          <h3>Creative Developer</h3>
+          <p>Learning · Building · Growing</p>
+          <div class="code-line"><span>const</span> dream = <em>"be better"</em>;</div>
+          <div class="code-line"><span>while</span> (learning) { <em>create();</em> }</div>
+          <div class="card-bottom"><span class="mini-dot"></span> AVAILABLE TO LEARN</div>
+        </div>
+        <div class="float-chip chip-html">〈/〉 HTML</div>
+        <div class="float-chip chip-css">✦ CSS</div>
+        <div class="float-chip chip-js">JS</div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✧</div>
+      </div>
+      <a href="#tentang" class="scroll-hint"><span></span> GULIR UNTUK MENJELAJAH</a>
+    </section>
+
+    <section class="section about-section" id="tentang">
+      <div class="section-heading reveal"><p class="section-kicker">01 / KENALI SAYA</p><h2>Tentang <span>Saya</span></h2><p>Sedikit cerita tentang perjalanan saya di dunia teknologi.</p></div>
+      <div class="about-grid">
+        <div class="about-copy reveal"><p class="large-copy">Saya adalah pelajar Rekayasa Perangkat Lunak yang memiliki rasa ingin tahu tinggi terhadap dunia <span>teknologi dan pengembangan web.</span></p><p>Saat ini saya menempuh pendidikan di SMK Negeri 2 Cipatujah. Saya terus mengembangkan kemampuan dalam membuat tampilan website, memahami logika pemrograman, dan membangun proyek sederhana sebagai bekal menuju dunia kerja.</p><p>Bagi saya, setiap baris kode adalah kesempatan untuk belajar dan berkembang.</p></div>
+        <div class="info-panel reveal">
+          <div class="info-row"><span>Nama</span><strong>Arya Mulyanto</strong></div>
+          <div class="info-row"><span>Sekolah</span><strong>SMK Negeri 2 Cipatujah</strong></div>
+          <div class="info-row"><span>Kelas</span><strong>XI RPL</strong></div>
+          <div class="info-row"><span>Jurusan</span><strong>Rekayasa Perangkat Lunak</strong></div>
+          <div class="info-row"><span>Minat</span><strong>Web Development & UI Design</strong></div>
+          <div class="info-row"><span>Domisili</span><strong>Tasikmalaya, Jawa Barat</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="keahlian">
+      <div class="section-heading reveal"><p class="section-kicker">02 / KEMAMPUAN</p><h2>Keahlian <span>Saya</span></h2><p>Teknologi yang sedang saya pelajari dan kembangkan.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon orange">〈/〉</div><div class="skill-title"><h3>HTML5</h3><span>Dasar Web</span></div><p>Menyusun struktur halaman web yang rapi dan semantik.</p><div class="skill-track"><span data-width="85%"></span></div><small>Terus berkembang</small></article>
+        <article class="skill-card reveal"><div class="skill-icon blue">✦</div><div class="skill-title"><h3>CSS3</h3><span>Styling</span></div><p>Mengatur layout, warna, animasi, dan tampilan responsif.</p><div class="skill-track"><span data-width="75%"></span></div><small>Terus berkembang</small></article>
+        <article class="skill-card reveal"><div class="skill-icon yellow">JS</div><div class="skill-title"><h3>JavaScript</h3><span>Interaktif</span></div><p>Membuat fitur interaktif dan logika dasar pada website.</p><div class="skill-track"><span data-width="60%"></span></div><small>Terus berkembang</small></article>
+        <article class="skill-card reveal"><div class="skill-icon purple">⌘</div><div class="skill-title"><h3>UI Design</h3><span>Desain</span></div><p>Mempelajari tata letak dan pengalaman pengguna.</p><div class="skill-track"><span data-width="65%"></span></div><small>Terus berkembang</small></article>
+      </div>
+      <p class="skill-note reveal">* Persentase merupakan ilustrasi tingkat belajar, bukan sertifikasi kemampuan.</p>
+    </section>
+
+    <section class="section projects-section" id="proyek">
+      <div class="section-heading reveal"><p class="section-kicker">03 / KARYA PILIHAN</p><h2>Proyek <span>Saya</span></h2><p>Beberapa contoh proyek latihan dalam perjalanan belajar saya.</p></div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-tilt><div class="project-preview preview-one"><div class="browser-bar"><i></i><i></i><i></i><span>myportfolio.dev</span></div><div class="mock-content"><div class="mock-nav"></div><div class="mock-title">Build your<br><b>digital future.</b></div><div class="mock-button"></div><div class="mock-circle"></div></div></div><div class="project-info"><div class="project-number">PROJECT 01</div><h3>Personal Portfolio</h3><p>Website portofolio pribadi untuk memperkenalkan profil, keahlian, dan karya.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="project-card reveal" data-tilt><div class="project-preview preview-two"><div class="browser-bar"><i></i><i></i><i></i><span>taskflow.app</span></div><div class="task-ui"><div class="task-head">My Tasks <b>＋</b></div><div class="task-item">✓ &nbsp; Belajar HTML</div><div class="task-item">✓ &nbsp; Latihan CSS</div><div class="task-item muted">○ &nbsp; Belajar JavaScript</div><div class="task-progress"><span></span></div></div></div><div class="project-info"><div class="project-number">PROJECT 02</div><h3>To-Do List App</h3><p>Aplikasi sederhana untuk mencatat dan mengelola daftar kegiatan harian.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="project-card reveal" data-tilt><div class="project-preview preview-three"><div class="browser-bar"><i></i><i></i><i></i><span>school.info</span></div><div class="school-ui"><div class="school-banner">EDUCATION<br><b>FOR EVERYONE.</b></div><div class="school-boxes"><span></span><span></span><span></span></div></div></div><div class="project-info"><div class="project-number">PROJECT 03</div><h3>Website Informasi Sekolah</h3><p>Konsep halaman informasi sekolah dengan navigasi yang mudah digunakan.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div></article>
+      </div>
+      <p class="project-note reveal">Catatan: proyek di atas adalah contoh/konsep latihan. Ganti dengan proyek yang benar-benar pernah kamu buat sebelum dikumpulkan.</p>
+    </section>
+
+    <section class="contact-section section" id="kontak">
+      <div class="contact-box reveal"><div class="contact-orb"></div><p class="section-kicker">04 / MARI TERHUBUNG</p><h2>Punya ide menarik?<br><span>Let's talk.</span></h2><p>Saya terbuka untuk belajar, bertukar ide, dan berkolaborasi dalam proyek menarik.</p><a class="btn btn-primary" href="mailto:emailkamu@example.com">Kirim Email <span>↗</span></a><div class="contact-social"><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#beranda">arya<span>.</span>dev</a><p>Dibuat dengan semangat belajar dan ☕</p><p>© <span id="year"></span> Arya Mulyanto. All rights reserved.</p></footer>
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
